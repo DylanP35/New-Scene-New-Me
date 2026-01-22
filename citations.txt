@@ -1,0 +1,7 @@
+`------------------------------------------------------------------------------------------------------
+What I prompted:
+Can you please check my code to make sure it follows this rubric?
+------------------------------------------------------------------------------------------------------
+What Solution I recieved:
+ChatGPT checked all my code and read the rubric to make sure that i followed all the requirements from the rubric.
+------------------------------------------------------------------------------------------------------

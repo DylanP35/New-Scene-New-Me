@@ -1,0 +1,4 @@
+stadium.png
+tahoe.png
+campfire.png
+bobblehead.png
